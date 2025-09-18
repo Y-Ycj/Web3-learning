@@ -1,0 +1,72 @@
+{
+	"compiler": {
+		"version": "0.8.30+commit.73712a01"
+	},
+	"language": "Solidity",
+	"output": {
+		"abi": [
+			{
+				"inputs": [
+					{
+						"internalType": "uint256[]",
+						"name": "_x",
+						"type": "uint256[]"
+					}
+				],
+				"name": "fCalldata",
+				"outputs": [
+					{
+						"internalType": "uint256[]",
+						"name": "",
+						"type": "uint256[]"
+					}
+				],
+				"stateMutability": "pure",
+				"type": "function"
+			},
+			{
+				"inputs": [],
+				"name": "fStorage",
+				"outputs": [],
+				"stateMutability": "nonpayable",
+				"type": "function"
+			}
+		],
+		"devdoc": {
+			"kind": "dev",
+			"methods": {},
+			"version": 1
+		},
+		"userdoc": {
+			"kind": "user",
+			"methods": {},
+			"version": 1
+		}
+	},
+	"settings": {
+		"compilationTarget": {
+			"Datastorage.sol": "Data"
+		},
+		"evmVersion": "prague",
+		"libraries": {},
+		"metadata": {
+			"bytecodeHash": "ipfs"
+		},
+		"optimizer": {
+			"enabled": false,
+			"runs": 200
+		},
+		"remappings": []
+	},
+	"sources": {
+		"Datastorage.sol": {
+			"keccak256": "0x7f9ffa543215fe8f1264d2a36dd1bdd31e8ad375936e3312c2ad55e5c17f843b",
+			"license": "MIT",
+			"urls": [
+				"bzz-raw://1f5b41a274cb4a1eeeea9ff37338e1867f2e743c301f072c7d74b25101b04d9f",
+				"dweb:/ipfs/QmVAGi9PqRT8SN3ajPVXYnNNaLtLpeukdRrseWURS19ke7"
+			]
+		}
+	},
+	"version": 1
+}
